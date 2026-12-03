@@ -1,0 +1,13 @@
+# build artifacts
+/build/
+/node_modules/
+*.o
+*.so
+*.dylib
+*.dll
+*.log
+
+# editors
+.vscode/
+.idea/
+*.swp

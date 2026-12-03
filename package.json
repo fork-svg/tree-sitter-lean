@@ -1,0 +1,40 @@
+{
+  "name": "tree-sitter-lean",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for the Lean 4 theorem prover (nvim-treesitter oriented)",
+  "main": "bindings/node",
+  "keywords": [
+    "tree-sitter",
+    "lean",
+    "lean4",
+    "parser",
+    "nvim-treesitter"
+  ],
+  "files": [
+    "grammar.js",
+    "src/**",
+    "queries/**",
+    "bindings/**"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "node-addon-api": "^8.0.0",
+    "node-gyp-build": "^4.8.0"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.0"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.lean",
+      "file-types": [
+        "lean"
+      ],
+      "injection-regex": "^(lean)$",
+      "highlights": "queries/highlights.scm",
+      "locals": "queries/locals.scm",
+      "folds": "queries/folds.scm",
+      "indents": "queries/indents.scm"
+    }
+  ]
+}

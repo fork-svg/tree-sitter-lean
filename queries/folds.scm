@@ -1,0 +1,25 @@
+; Lean 4 folding queries (node names match grammar.js).
+
+[
+  (namespace)
+  (section)
+  (definition)
+  (theorem)
+  (example)
+  (inductive)
+  (structure)
+  (instance)
+  (axiom)
+  (lambda)
+  (forall)
+  (let)
+  (if_expr)
+  (match)
+  (do)
+  (by_block)
+  (paren)
+  (list)
+  (attribute_command)
+  (block_comment)
+  (doc_comment)
+] @fold
